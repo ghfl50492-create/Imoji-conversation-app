@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">EmojiBoard</string>
+    <string name="ime_service_label">EmojiBoard</string>
+    <string name="ime_subtype_label">English &amp; Hinglish</string>
+    <string name="ime_subtype_hindi_label">Hindi / Hinglish</string>
+    <string name="decode_action_label">Decode EmojiBoard</string>
+
+    <!-- Navigation Tabs -->
+    <string name="tab_setup">Setup</string>
+    <string name="tab_decode">Decode</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Setup Screen -->
+    <string name="setup_hero_title">Say it with Emoji</string>
+    <string name="setup_hero_subtitle">Type normally in Hindi, Hinglish, or English. EmojiBoard turns your words into emoji and hides the real text inside.</string>
+    <string name="setup_progress_ready">All set! Open WhatsApp and start typing.</string>
+    <string name="setup_progress_pending">Complete these 3 easy steps to start:</string>
+
+    <string name="step1_title">1. Turn on EmojiBoard</string>
+    <string name="step1_desc">Open phone keyboard settings and switch on EmojiBoard.</string>
+    <string name="step1_button">Open Keyboard Settings</string>
+    <string name="step1_done">Turned On</string>
+
+    <string name="step2_title">2. Choose EmojiBoard</string>
+    <string name="step2_desc">Pick EmojiBoard as your active keyboard when typing.</string>
+    <string name="step2_button">Choose EmojiBoard</string>
+    <string name="step2_done">Active Keyboard</string>
+
+    <string name="step3_title">3. Paste Gemini API Key</string>
+    <string name="step3_desc">Paste your free Google AI Studio key so EmojiBoard can translate sentences.</string>
+    <string name="api_key_hint">Paste key starting with AIza…</string>
+    <string name="btn_paste">Paste</string>
+    <string name="btn_save_key">Save Key</string>
+    <string name="btn_test_key">Test Key</string>
+    <string name="btn_get_key">Get Free Key</string>
+    <string name="key_saved_badge">Key Saved Securely</string>
+
+    <string name="test_box_title">Try EmojiBoard Right Here</string>
+    <string name="test_box_hint">Tap here and type: kal subah mere ghar aa jana</string>
+
+    <!-- Decode Screen -->
+    <string name="decode_title">Read Hidden Message</string>
+    <string name="decode_subtitle">Paste an emoji message from WhatsApp to see the real words hidden inside.</string>
+    <string name="decode_input_hint">Paste emoji message here…</string>
+    <string name="btn_paste_and_decode">Paste &amp; Decode</string>
+    <string name="btn_clear">Clear</string>
+    <string name="decoded_label">Original Message</string>
+    <string name="decode_empty_title">Nothing decoded yet</string>
+    <string name="decode_empty_tip">Copy an EmojiBoard message from WhatsApp, or select the message in WhatsApp and tap “Decode EmojiBoard”.</string>
+    <string name="decode_not_found">No hidden EmojiBoard text found in this message.</string>
+    <string name="btn_copy_decoded">Copy Text</string>
+    <string name="copied_feedback">Copied!</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Keyboard Settings</string>
+    <string name="settings_api_section">Gemini API Key</string>
+    <string name="settings_api_desc">Stored safely on this phone with Android Keystore encryption. Never shared.</string>
+    <string name="settings_remove_key">Remove Saved Key</string>
+    <string name="settings_behavior_section">Typing Behavior</string>
+    <string name="settings_auto_translate_title">Auto-suggest after pause</string>
+    <string name="settings_auto_translate_desc">Wait 1 second after typing to fetch 3 emoji ideas automatically.</string>
+    <string name="settings_howto_section">How to Install &amp; Use</string>
+    <string name="settings_howto_body">1. Enable EmojiBoard in System Settings.\n2. Tap the globe key on any keyboard to switch.\n3. Type in Hindi, Hinglish, or English and tap any emoji suggestion.\n4. Receivers can highlight the emoji in WhatsApp and tap Decode EmojiBoard, or paste it in the Decode tab.</string>
+
+    <!-- Keyboard / IME UI -->
+    <string name="ime_idle_hint">Type a sentence — pause 1s or tap ✨ for emoji</string>
+    <string name="ime_loading">Finding 3 emoji ideas…</string>
+    <string name="ime_offline_error">No internet — normal typing still works</string>
+    <string name="ime_no_key_error">Add Gemini API key in EmojiBoard app</string>
+    <string name="ime_api_error">Could not reach Gemini — keep typing</string>
+    <string name="ime_cd_emoji_trigger">Translate sentence to emoji</string>
+    <string name="ime_cd_switch_keyboard">Switch keyboard</string>
+    <string name="ime_cd_backspace">Delete character</string>
+    <string name="ime_cd_shift">Shift</string>
+    <string name="ime_cd_enter">Enter or send</string>
+</resources>

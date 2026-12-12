@@ -1,0 +1,6 @@
+{
+  "name": "EmojiBoard",
+  "description": "Smart custom Android keyboard that translates typed Hindi, Hinglish, and English into emoji with hidden zero-width original text.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
